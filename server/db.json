@@ -1,0 +1,36 @@
+{
+  "reports": [
+    {
+      "id": "rep-1",
+      "category": "Collision",
+      "description": "Minor two-car collision at intersection. Road is partially blocked.",
+      "severity": "Medium",
+      "latitude": 37.774929,
+      "longitude": -122.419416,
+      "timestamp": "2026-05-22T13:45:07.010Z"
+    },
+    {
+      "id": "rep-2",
+      "category": "Flat Tyre / Breakdown",
+      "description": "Stuck on highway shoulder with a ruptured tyre.",
+      "severity": "Low",
+      "latitude": 37.785834,
+      "longitude": -122.406417,
+      "timestamp": "2026-05-22T12:45:07.011Z"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "c-1",
+      "name": "National Emergency Services",
+      "phone": "911",
+      "relation": "Hotline"
+    },
+    {
+      "id": "c-2",
+      "name": "Roadside Breakdown Assistance",
+      "phone": "18005550199",
+      "relation": "Towing & Recovery"
+    }
+  ]
+}
